@@ -119,9 +119,15 @@ class _WearSenderAppState extends State<WearSenderApp> {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      theme: ThemeData.dark(
+      theme: ThemeData(
         useMaterial3: true,
-      ).copyWith(colorScheme: ColorScheme.fromSeed(seedColor: Colors.red)),
+        scaffoldBackgroundColor: Colors.black,
+        colorScheme: ColorScheme.fromSeed(
+          seedColor: Colors.red,
+          brightness: Brightness.dark,
+          surface: Colors.black,
+        ),
+      ),
       home: Scaffold(
         body: Center(
           child: SingleChildScrollView(
